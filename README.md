@@ -104,7 +104,7 @@ The project was trained using publicly available crop disease datasets.
 ## 📚 Documentation
 
 - 📄 Final Project Report → `docs/Final_Report.pdf`
-- 📑 Project Presentation → `docs/Presentation.pdf`
+- 📑 Project Presentation → `docs/CropCare.pdf`
 
 ---
 
